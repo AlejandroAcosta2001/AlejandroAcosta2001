@@ -1,4 +1,10 @@
-# 👋 Hola, soy Daniel Alejandro García Acosta
+<div align = "center">
+  <h1 align = "center"> Hola, Soy Daniel Alejandro👋</h1>
+</div>
+
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2e49d899-88f7-4ba8-b86d-e2944e4c2c79" />
+
 
 **Egresado de Licenciatura en Informática — UNAM (FES Cuautitlán)** | Promedio: **9.0**  
 🎯 **Objetivo profesional:** Soporte Técnico / Help Desk, con proyección de crecimiento hacia **Infraestructura TI y Ciberseguridad**.
