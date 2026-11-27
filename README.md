@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hola, soy Daniel Alejandro García Acosta
 
-<!--
-**AlejandroAcosta2001/AlejandroAcosta2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Egresado de Licenciatura en Informática — UNAM (FES Cuautitlán)** | Promedio: **9.0**  
+🎯 **Objetivo profesional:** Soporte Técnico / Help Desk, con proyección de crecimiento hacia **Infraestructura TI y Ciberseguridad**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Sobre mí
+
+Profesional recién egresado en Informática con experiencia práctica en atención a usuarios, diagnóstico y resolución de incidentes de hardware y software en entornos Windows y Linux, mantenimiento preventivo/correctivo y soporte a redes e impresoras. Complemento mi perfil operativo con conocimientos sólidos en administración de bases de datos relacionales y desarrollo web, lo que me permite comprender el funcionamiento integral de los sistemas desde la capa física hasta la aplicación.
+
+---
+
+## 🛠️ Habilidades Técnicas
+
+* **Soporte Técnico e Infraestructura:** Diagnóstico y resolución de fallas (hardware y software), mantenimiento preventivo y correctivo de equipos de cómputo, configuración de impresoras en red, conectividad y redes básicas (TCP/IP, direccionamiento, cableado).
+* **Sistemas Operativos:** Windows (administración, optimización y soporte a usuario final) y Linux (Linux Mint / Ubuntu, manejo de terminal y servicios locales).
+* **Bases de Datos:** MySQL, MariaDB, PostgreSQL, consultas SQL, modelado relacional, control de acceso y optimización básica.
+* **Desarrollo Web:** HTML5, CSS3, Bootstrap, JavaScript, AngularJS, PHP.
+* **Herramientas y Análisis:** Git, GitHub, XAMPP/LAMPP, Power BI.
+
+---
+
+## 🚀 Proyectos Destacados
+
+### 🏥 [MEDICOM — Plataforma Web de Servicios Médicos](https://github.com/AlejandroAcosta2001/Medicom)
+Sistema web integral para la consulta de servicios médicos, catálogo de especialidades, gestión de citas y panel administrativo.
+* **Stack:** HTML5, Bootstrap, AngularJS, PHP, MySQL.
+* **Demo en vivo:** [Ver aplicación desplegada](https://medicomweb.infinityfree.me/public/index.html)
+
+
+---
+
+## 📫 Contacto
+* **Correo:** alejandroacosta656@gmail.com
