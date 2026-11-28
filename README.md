@@ -1,7 +1,7 @@
 ### Hola, Soy Daniel Acosta <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> 
 [![Gmail Badge](https://img.shields.io/badge/-alejandroacosta656@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:asterp04@gmail.com)](mailto:alejandroacosta656@gmail.com)
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2e49d899-88f7-4ba8-b86d-e2944e4c2c79" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/2e49d899-88f7-4ba8-b86d-e2944e4c2c79" />
 
 
 ---
@@ -20,7 +20,7 @@ Recién egresado de Licenciatura en Informática — UNAM (FES Cuautitlán) con 
 ## Lenguajes de Programacion
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,css,postgres,github,html,js,linux,mysql,vscode,&perline=14"/>
+    <img src="https://skillicons.dev/icons?i=git,css,postgres,github,html,js,mysql,vscode,&perline=14"/>
   </a>
 </p>
 
